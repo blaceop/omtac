@@ -1,0 +1,177 @@
+:root {
+  color: #1f2937;
+  background: #f6f7fb;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+header, .panel-header, .step-title, .result-header, .row-actions, .create-box {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+header {
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+.eyebrow {
+  color: #6366f1;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 18px;
+}
+
+.main-column {
+  display: grid;
+  gap: 18px;
+}
+
+.panel, .step-card, .result-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+.panel {
+  padding: 18px;
+}
+
+.sidebar {
+  align-self: start;
+  display: grid;
+  gap: 8px;
+}
+
+.sidebar button {
+  text-align: left;
+}
+
+.steps, .results {
+  display: grid;
+  gap: 14px;
+}
+
+.step-card, .result-card {
+  padding: 14px;
+}
+
+.step-title {
+  margin-bottom: 10px;
+}
+
+.step-title input {
+  flex: 1;
+}
+
+.badge {
+  background: #eef2ff;
+  border-radius: 999px;
+  color: #4f46e5;
+  display: inline-grid;
+  font-weight: 700;
+  height: 28px;
+  place-items: center;
+  width: 28px;
+}
+
+input, select, textarea {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font: inherit;
+  padding: 10px 12px;
+}
+
+textarea {
+  width: 100%;
+}
+
+button {
+  background: #4f46e5;
+  border: 0;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+  padding: 10px 12px;
+}
+
+button:disabled {
+  background: #a5b4fc;
+  cursor: not-allowed;
+}
+
+button.selected {
+  background: #111827;
+}
+
+button.danger {
+  background: #dc2626;
+}
+
+.muted {
+  color: #6b7280;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+.error-box {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+pre {
+  background: #f9fafb;
+  border-radius: 10px;
+  overflow: auto;
+  padding: 12px;
+  white-space: pre-wrap;
+}
+
+.status {
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+}
+
+.status.pending {
+  background: #f3f4f6;
+}
+
+.status.running {
+  background: #fef3c7;
+}
+
+.status.completed {
+  background: #dcfce7;
+}
+
+.status.failed {
+  background: #fee2e2;
+}
